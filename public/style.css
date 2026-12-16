@@ -119,15 +119,11 @@ li {
   flex: 1;
 }
 .nav-section {
-  font-size: 0.875rem;
+  font-size: 10px;
   text-align: center;
 }
 .nav-section a {
   margin: 10px;
-}
-.nav-break {
-  width: auto;
-  margin: 10px 0 0;
 }
 .scroll-header {
   margin: 0 1rem;
@@ -193,6 +189,30 @@ li {
 .center-content {
   margin-bottom: 30px;
   border: 1px solid #393941;
+}
+.div-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  border-bottom: 1px solid #393941;
+}
+.window-content {
+  margin: 10px;
+  padding: 15px;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      #ffffff00 0px,
+      #ffffff04 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    #0e0d0d;
+  border: 1px dashed #393941;
 }
 .center-img {
   width: auto;
