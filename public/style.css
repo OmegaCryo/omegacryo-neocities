@@ -108,12 +108,12 @@ li {
 .wrapper {
   max-width: 900px;
   margin: 0 auto;
+  font-size: 0.625rem;
 }
 .clock-container {
   text-align: end;
   margin: 10px;
   padding: 10px;
-  font-size: 0.625rem;
 }
 .nav-container {
   flex: 1;
@@ -136,10 +136,9 @@ li {
 }
 .scroll-header-inner {
   display: inline-block;
-  font-size: 0.625rem;
   white-space: nowrap;
   padding-left: 100%;
-  animation: scroll-left 20s linear infinite;
+  animation: scroll-left 30s linear infinite;
 }
 @keyframes scroll-left {
   0% {
@@ -183,12 +182,22 @@ li {
   padding: 5px;
 }
 .container p {
-  font-size: 0.75rem;
   padding: 5px;
+}
+.center-img {
+  width: auto;
+  height: 250px;
+}
+.center-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 80% 20%;
 }
 .center-content {
   margin-bottom: 30px;
   border: 1px solid #393941;
+  border-radius: 3px;
 }
 .div-header {
   display: flex;
@@ -196,7 +205,6 @@ li {
   align-items: center;
   padding: 10px;
   color: #fff;
-  font-size: 10px;
   letter-spacing: 1.5px;
   border-bottom: 1px solid #393941;
 }
@@ -212,25 +220,14 @@ li {
       transparent 4px
     ),
     #0e0d0d;
-  border: 1px dashed #393941;
+  border: 0.5px dashed #393941;
 }
-.center-img {
-  width: auto;
-  height: 250px;
+.social-link {
+  padding: 10px;
 }
-.center-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 80% 20%;
-}
-.grid-center {
-  display: grid;
-  grid-template-columns: 450px 1fr;
-  gap: 10px;
-}
-.grid-center li {
-  font-size: 0.75rem;
+.social-link a {
+  border: 1px solid #fff;
+  padding: 5px;
 }
 .updates {
   height: 250px;
@@ -240,43 +237,6 @@ li {
 th,
 td,
 .todo {
-  font-size: 0.75rem;
-  padding: 10px;
-}
-.left-section {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-right: 10px;
-  text-align: center;
-}
-.left-content {
-  font-size: 0.75rem;
-  border: 1px solid #393941;
-  padding: 10px;
-}
-.avatar {
-  width: 145px;
-  height: 120px;
-  background-image: url(images/sylusavatar2.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-  margin: 10px;
-  display: inline-block;
-}
-.status-content {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-.social-home {
-  border: none;
-  display: flex;
-  justify-content: center;
-}
-.social-home li {
-  display: inline;
-  text-align: center;
   padding: 10px;
 }
 /*ABOUT.HTML*/
