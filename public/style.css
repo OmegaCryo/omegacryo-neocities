@@ -3,11 +3,26 @@
   margin: 0;
   padding: 0;
 }
+
 /*GLOBAL*/
 body {
   font-family: "Roboto Mono", monospace;
   background-color: #000;
   color: #fff;
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  z-index: 999;
 }
 h5 {
   padding: 5px;
@@ -34,7 +49,8 @@ a {
   text-decoration: none;
 }
 a:hover {
-  text-decoration: underline;
+  color: #92c1e2;
+  text-shadow: 0 0 6px var(#92c1e2);
 }
 @keyframes hover {
   50% {
@@ -127,7 +143,7 @@ li {
 }
 .scroll-header {
   margin: 0 1rem;
-  box-sizing: hidden;
+  box-sizing: border-box;
   overflow: hidden;
   padding: 8px;
   border: 1px solid #fff;
@@ -198,6 +214,7 @@ li {
   margin-bottom: 30px;
   border: 1px solid #393941;
   border-radius: 3px;
+  box-shadow: 4px 4px 0 #1a1a1f;
 }
 .div-header {
   display: flex;
@@ -207,6 +224,13 @@ li {
   color: #fff;
   letter-spacing: 1.5px;
   border-bottom: 1px solid #393941;
+}
+.div-header span:first-child {
+  color: #92c1e2;
+}
+.window-close {
+  padding: 0 2px;
+  cursor: pointer;
 }
 .window-content {
   margin: 10px;
@@ -229,10 +253,16 @@ li {
   border: 1px solid #fff;
   padding: 5px;
 }
+.social-link a:hover {
+  border: 1px solid #92c1e2;
+}
 .updates {
   height: 250px;
   overflow: hidden;
   overflow-y: scroll;
+}
+th {
+  color: #92c1e2;
 }
 th,
 td,
