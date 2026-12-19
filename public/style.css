@@ -246,6 +246,10 @@ li {
     #0e0d0d;
   border: 0.5px dashed #393941;
 }
+.read-me {
+  display: flex;
+  align-items: center;
+}
 .social-link {
   padding: 10px;
 }
