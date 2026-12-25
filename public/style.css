@@ -273,6 +273,9 @@ td,
 .todo {
   padding: 10px;
 }
+#statuscafe {
+  margin-bottom: 10px;
+}
 /*ABOUT.HTML*/
 .about-container {
   background: #000;
@@ -351,7 +354,6 @@ td,
   display: block;
   font-size: 0.75rem;
 }
-
 /*SITE MAP*/
 .sm-container a,
 h4 {
